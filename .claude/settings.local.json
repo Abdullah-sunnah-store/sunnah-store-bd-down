@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git --version)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(where git:*)",
+      "Bash(cmd /c git --version)",
+      "Bash(cmd /c where git)",
+      "Read(//c/Program Files/Git/cmd//**)",
+      "Read(//c/Program Files/Git/bin//**)",
+      "Bash(powershell:*)",
+      "Bash(cmd:*)",
+      "Bash(/c/Program Files/Git/cmd/git.exe:*)"
+    ]
+  }
+}
