@@ -1194,6 +1194,132 @@
         "padding-block-end": 32
       }
     },
+    "spotlight_P8UmjN": {
+      "type": "spotlight",
+      "blocks": {
+        "item_Ut7axa": {
+          "type": "item",
+          "settings": {
+            "collection": "all-gifts",
+            "label": "Gift Box",
+            "link": "shopify://collections/all-gifts"
+          }
+        },
+        "item_LYTzJU": {
+          "type": "item",
+          "settings": {
+            "collection": "frames",
+            "label": "Frames",
+            "link": "shopify://collections/frames"
+          }
+        },
+        "item_NAeGhx": {
+          "type": "item",
+          "settings": {
+            "collection": "essentials",
+            "label": "Wallets",
+            "link": "shopify://collections/essentials"
+          }
+        },
+        "item_pkGqLW": {
+          "type": "item",
+          "settings": {
+            "collection": "mugs",
+            "label": "Mugs",
+            "link": "shopify://collections/mugs"
+          }
+        },
+        "item_zBAXLx": {
+          "type": "item",
+          "settings": {
+            "collection": "gold-foiled",
+            "label": "Notebooks",
+            "link": "shopify://collections/notebooks"
+          }
+        },
+        "item_YVjWhP": {
+          "type": "item",
+          "settings": {
+            "collection": "attar-for-him",
+            "label": "Attar",
+            "link": "shopify://collections/attar-for-him"
+          }
+        },
+        "item_fWtJbm": {
+          "type": "item",
+          "settings": {
+            "collection": "prayer-mat",
+            "label": "Prayer Mat",
+            "link": "shopify://collections/prayer-mat"
+          }
+        },
+        "item_fih7my": {
+          "type": "item",
+          "settings": {
+            "collection": "foods",
+            "label": "Food",
+            "link": "shopify://collections/foods"
+          }
+        },
+        "item_ncmdca": {
+          "type": "item",
+          "settings": {
+            "collection": "kids-frames",
+            "label": "Kids Frames",
+            "link": "shopify://collections/kids-frames"
+          }
+        },
+        "item_YWMdfw": {
+          "type": "item",
+          "settings": {
+            "collection": "sunglass-cover",
+            "label": "Sunglass Cover",
+            "link": ""
+          }
+        },
+        "item_7W48BV": {
+          "type": "item",
+          "settings": {
+            "collection": "spray-perfume",
+            "label": "Perfume",
+            "link": "shopify://collections/spray-perfume"
+          }
+        },
+        "item_xxKtBd": {
+          "type": "item",
+          "settings": {
+            "collection": "academic",
+            "label": "",
+            "link": "shopify://collections/academic"
+          }
+        }
+      },
+      "block_order": [
+        "item_Ut7axa",
+        "item_LYTzJU",
+        "item_NAeGhx",
+        "item_pkGqLW",
+        "item_zBAXLx",
+        "item_YVjWhP",
+        "item_fWtJbm",
+        "item_fih7my",
+        "item_ncmdca",
+        "item_YWMdfw",
+        "item_7W48BV",
+        "item_xxKtBd"
+      ],
+      "name": "Spotlight",
+      "settings": {
+        "heading": "SPOTLIGHT",
+        "heading_tag": "h2",
+        "subheading": "Classic silhouettes and cutting-edge innovation to build your game from the ground up.",
+        "items_per_row": 6,
+        "section_width": "wide",
+        "color_scheme": "",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
     "collection_links_TgT84W": {
       "type": "collection-links",
       "blocks": {
@@ -1231,6 +1357,7 @@
           "block_order": []
         }
       },
+      "disabled": true,
       "name": "t:names.collection_links_spotlight",
       "settings": {
         "collection_list": [
@@ -2519,6 +2646,7 @@
     "section_FYEV9C",
     "section_Li6BNn",
     "section_YWf4TQ",
+    "spotlight_P8UmjN",
     "collection_links_TgT84W",
     "layered_slideshow_DPPREw",
     "section_refLEF",

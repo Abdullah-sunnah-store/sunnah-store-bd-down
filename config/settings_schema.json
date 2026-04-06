@@ -1770,6 +1770,36 @@
       },
       {
         "type": "header",
+        "content": "Free Shipping Bar"
+      },
+      {
+        "type": "checkbox",
+        "id": "free_shipping_bar_enabled",
+        "label": "Show free shipping bar",
+        "default": false
+      },
+      {
+        "type": "number",
+        "id": "free_shipping_threshold",
+        "label": "Free shipping threshold (in cents)",
+        "info": "Enter amount in cents. E.g. 200000 = 2000 Tk",
+        "default": 200000
+      },
+      {
+        "type": "text",
+        "id": "free_shipping_bar_label",
+        "label": "Bar message",
+        "info": "Use {{amount}} for the remaining amount",
+        "default": "Spend {{amount}} more to get Free Shipping"
+      },
+      {
+        "type": "text",
+        "id": "free_shipping_reached_label",
+        "label": "Message when threshold reached",
+        "default": "You've unlocked Free Shipping!"
+      },
+      {
+        "type": "header",
         "content": "t:content.product_media"
       },
       {
