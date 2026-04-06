@@ -10,7 +10,8 @@
       "Read(//c/Program Files/Git/bin//**)",
       "Bash(powershell:*)",
       "Bash(cmd:*)",
-      "Bash(/c/Program Files/Git/cmd/git.exe:*)"
+      "Bash(/c/Program Files/Git/cmd/git.exe:*)",
+      "WebFetch(domain:prnt.sc)"
     ]
   }
 }
