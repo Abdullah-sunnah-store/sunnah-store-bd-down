@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "frames-customizer": {
+      "type": "frames-customizer",
+      "settings": {
+        "badge_text": "Customize Your Own",
+        "add_to_cart_text": "Add to Cart",
+        "show_description": false,
+        "bg_color": "#ffffff",
+        "stage_bg_color": "#f7f7f7",
+        "panel_bg_color": "#ffffff"
+      }
+    }
+  },
+  "order": ["frames-customizer"]
+}
