@@ -60,7 +60,7 @@
   {%- endif -%}
 {% elsif background_media == 'image' %}
   <div
-    class="background-image-container{% if background_image_position == 'fit' %} background-image-fit{% endif %}"
+    class="background-image-container{% if background_image_position == 'fit' %} background-image-fit{% endif %}{% if background_image_position_mobile == 'fit' %} background-image-fit-mobile{% elsif background_image_position_mobile == 'cover' %} background-image-cover-mobile{% endif %}"
   >
     {% liquid
       # Define sizes based on page width setting whether this is called from a section or block

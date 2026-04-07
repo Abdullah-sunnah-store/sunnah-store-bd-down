@@ -336,8 +336,8 @@
         "products_to_show": 12,
         "label": "WHAT'S NEW TODAY",
         "subtitle": "Discover what just landed",
-        "button_text": "Shop now",
-        "bg_color": "#ffffff",
+        "button_text": "SHOP NOW",
+        "bg_color": "#f5f0e8",
         "text_color": "#1a1a1a",
         "accent_color": "#c0392b",
         "btn_bg_color": "#1a1a1a",
@@ -371,6 +371,7 @@
             "background_media": "none",
             "video_position": "cover",
             "background_image_position": "cover",
+            "background_image_position_mobile": "cover",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
@@ -543,6 +544,7 @@
             "video_position": "cover",
             "background_image": "shopify://shop_images/For_her_package_Mobile_Banner.jpg",
             "background_image_position": "cover",
+            "background_image_position_mobile": "cover",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
@@ -642,6 +644,7 @@
             "video_position": "cover",
             "background_image": "shopify://shop_images/E.jpg",
             "background_image_position": "cover",
+            "background_image_position_mobile": "cover",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
@@ -779,6 +782,7 @@
             "background_media": "none",
             "video_position": "cover",
             "background_image_position": "cover",
+            "background_image_position_mobile": "cover",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
@@ -819,6 +823,7 @@
                 "background_media": "none",
                 "video_position": "cover",
                 "background_image_position": "cover",
+                "background_image_position_mobile": "cover",
                 "border": "none",
                 "border_width": 1,
                 "border_opacity": 100,
@@ -917,6 +922,7 @@
                 "background_media": "none",
                 "video_position": "cover",
                 "background_image_position": "cover",
+                "background_image_position_mobile": "cover",
                 "border": "none",
                 "border_width": 1,
                 "border_opacity": 100,
@@ -1095,6 +1101,7 @@
             "background_media": "none",
             "video_position": "cover",
             "background_image_position": "cover",
+            "background_image_position_mobile": "cover",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
@@ -1165,6 +1172,7 @@
         "video_84BPnb",
         "group_cayYhJ"
       ],
+      "disabled": true,
       "name": "t:names.video_section",
       "settings": {
         "content_direction": "column",
@@ -1200,6 +1208,7 @@
         "item_Ut7axa": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/Demo_01.jpg",
             "collection": "all-gifts",
             "label": "Gift Box",
             "link": "shopify://collections/all-gifts"
@@ -1208,6 +1217,7 @@
         "item_LYTzJU": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/Demo_03.jpg",
             "collection": "frames",
             "label": "Frames",
             "link": "shopify://collections/frames"
@@ -1216,6 +1226,7 @@
         "item_NAeGhx": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/Demo_02.jpg",
             "collection": "essentials",
             "label": "Wallets",
             "link": "shopify://collections/essentials"
@@ -1224,6 +1235,7 @@
         "item_pkGqLW": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/Demo_04.jpg",
             "collection": "mugs",
             "label": "Mugs",
             "link": "shopify://collections/mugs"
@@ -1232,6 +1244,7 @@
         "item_zBAXLx": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/Demo_05.jpg",
             "collection": "gold-foiled",
             "label": "Notebooks",
             "link": "shopify://collections/notebooks"
@@ -1240,6 +1253,7 @@
         "item_YVjWhP": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/Demo_05.jpg",
             "collection": "attar-for-him",
             "label": "Attar",
             "link": "shopify://collections/attar-for-him"
@@ -1248,6 +1262,7 @@
         "item_fWtJbm": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/Demo_05.jpg",
             "collection": "prayer-mat",
             "label": "Prayer Mat",
             "link": "shopify://collections/prayer-mat"
@@ -1256,6 +1271,7 @@
         "item_fih7my": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/Demo_05.jpg",
             "collection": "foods",
             "label": "Food",
             "link": "shopify://collections/foods"
@@ -1264,6 +1280,7 @@
         "item_ncmdca": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/DSC5655.jpg",
             "collection": "kids-frames",
             "label": "Kids Frames",
             "link": "shopify://collections/kids-frames"
@@ -1313,8 +1330,20 @@
         "heading": "SPOTLIGHT",
         "heading_tag": "h2",
         "subheading": "Classic silhouettes and cutting-edge innovation to build your game from the ground up.",
-        "items_per_row": 6,
-        "section_width": "wide",
+        "title_font_size": 60,
+        "title_font_weight": "900",
+        "subheading_font_size": 15,
+        "label_font_size": 15,
+        "label_font_weight": "700",
+        "items_per_row": 4,
+        "image_size": 100,
+        "row_gap": 40,
+        "header_spacing": 28,
+        "mobile_limit": 6,
+        "show_see_all": true,
+        "see_all_label": "See All",
+        "section_width": "page-width",
+        "custom_width": 1000,
         "color_scheme": "",
         "padding_top": 60,
         "padding_bottom": 60
@@ -1700,7 +1729,7 @@
         "image_8HxFAH": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/DSC08951_2.jpg",
+            "image": "shopify://shop_images/Demo_BG.jpg",
             "link": "",
             "image_ratio": "square",
             "width": "fill",
@@ -1741,6 +1770,7 @@
             "background_media": "none",
             "video_position": "cover",
             "background_image_position": "cover",
+            "background_image_position_mobile": "cover",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
@@ -2051,6 +2081,7 @@
           ]
         }
       },
+      "disabled": true,
       "name": "Featured collection",
       "settings": {
         "collection": "mugs",
@@ -2299,18 +2330,18 @@
         "hotspot_product_rJWVma": {
           "type": "_hotspot-product",
           "settings": {
-            "product": "hajj-journal-bangla-version-2",
-            "x-position": 44,
-            "y-position": 89
+            "product": "sister-mug",
+            "x-position": 47,
+            "y-position": 70
           },
           "blocks": {}
         },
         "hotspot_product_nHQTAj": {
           "type": "_hotspot-product",
           "settings": {
-            "product": "pocket-quran-colour-coded-tajweed-rules",
-            "x-position": 66,
-            "y-position": 24
+            "product": "mother-mug",
+            "x-position": 55,
+            "y-position": 37
           },
           "blocks": {}
         },
@@ -2318,9 +2349,9 @@
           "type": "_hotspot-product",
           "name": "t:names.hotspot_product",
           "settings": {
-            "product": "hajj-dua-card-version-2",
-            "x-position": 86,
-            "y-position": 76
+            "product": "brother-mug",
+            "x-position": 55,
+            "y-position": 59
           },
           "blocks": {}
         },
@@ -2328,9 +2359,9 @@
           "type": "_hotspot-product",
           "name": "t:names.hotspot_product",
           "settings": {
-            "product": "miswak-with-cover-black",
-            "x-position": 51,
-            "y-position": 32
+            "product": "father-mug",
+            "x-position": 46,
+            "y-position": 52
           },
           "blocks": {}
         },
@@ -2370,7 +2401,7 @@
       ],
       "name": "t:names.product_hotspots",
       "settings": {
-        "image": "shopify://shop_images/34ec068f-Website-Hajj-Package-DSC06369.webp",
+        "image": "shopify://shop_images/The_heads_of_the_family_-_Mug_package_-_Desktop_Banner_reduced.jpg",
         "toggle_overlay": true,
         "overlay_color": "#00000042",
         "overlay_style": "solid",

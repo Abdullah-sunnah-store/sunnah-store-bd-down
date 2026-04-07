@@ -655,6 +655,17 @@ p:empty {
   object-fit: contain;
 }
 
+@media screen and (max-width: 749px) {
+  .background-image-fit-mobile img,
+  .background-image-fit-mobile svg {
+    object-fit: contain;
+  }
+  .background-image-cover-mobile img,
+  .background-image-cover-mobile svg {
+    object-fit: cover;
+  }
+}
+
 .svg-wrapper {
   color: currentcolor;
   display: inline-flex;

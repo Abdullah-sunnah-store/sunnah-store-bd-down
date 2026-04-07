@@ -33,16 +33,17 @@
             "height": "fit",
             "custom_height": 100,
             "inherit_color_scheme": false,
-            "color_scheme": "",
-            "background_media": "image",
+            "color_scheme": "scheme-2",
+            "background_media": "none",
             "video_position": "cover",
-            "background_image": "shopify://shop_images/Tss_footer_Logo.webp",
+            "background_image": "shopify://shop_images/Tss_Header_logo_430x_9db16241-0f8c-4b6b-8307-963ec2f9a9cc.avif",
             "background_image_position": "fit",
+            "background_image_position_mobile": "fit",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
             "border_radius": 0,
-            "toggle_overlay": true,
+            "toggle_overlay": false,
             "overlay_color": "#ffffff7a",
             "overlay_style": "solid",
             "gradient_direction": "to top",
@@ -140,6 +141,7 @@
                 "background_media": "none",
                 "video_position": "cover",
                 "background_image_position": "cover",
+                "background_image_position_mobile": "cover",
                 "border": "none",
                 "border_width": 1,
                 "border_opacity": 100,
@@ -255,7 +257,7 @@
       "settings": {
         "section_width": "page-width",
         "gap": 30,
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-2",
         "padding-block-start": 30,
         "padding-block-end": 30
       }
@@ -310,7 +312,7 @@
         "section_width": "page-width",
         "gap": 24,
         "divider_thickness": 0,
-        "color_scheme": "",
+        "color_scheme": "scheme-2",
         "padding-block-start": 20,
         "padding-block-end": 48
       }
