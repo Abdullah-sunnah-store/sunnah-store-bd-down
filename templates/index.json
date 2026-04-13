@@ -120,212 +120,305 @@
         "padding-block-end": 40
       }
     },
-    "product_list_fa6P9H": {
-      "type": "product-list",
+    "bestseller_carousel_bgNiCU": {
+      "type": "bestseller-carousel",
       "blocks": {
-        "static-header": {
-          "type": "_product-list-content",
-          "name": "t:names.header",
-          "static": true,
+        "category_xkG4TC": {
+          "type": "category",
           "settings": {
-            "content_direction": "row",
-            "vertical_on_mobile": false,
-            "horizontal_alignment": "space-between",
-            "vertical_alignment": "center",
-            "align_baseline": true,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 12,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "product_list_text_YFtzcL": {
-              "type": "_product-list-text",
-              "name": "t:names.collection_title",
-              "settings": {
-                "text": "<h3>{{ closest.collection.title }}</h3>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h4",
-                "font": "var(--font-body--family)",
-                "font_size": "",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "product_list_button_MWeP9V": {
-              "type": "_product-list-button",
-              "name": "t:names.product_list_button",
-              "settings": {
-                "label": "View all",
-                "open_in_new_tab": false,
-                "style_class": "link",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "product_list_text_YFtzcL",
-            "product_list_button_MWeP9V"
-          ]
+            "label": "Wallet",
+            "sublabel": "",
+            "image": "shopify://shop_images/Demo_BG_4.jpg",
+            "link": "shopify://collections/bags-for-him",
+            "highlighted": false,
+            "badge": ""
+          }
         },
-        "static-product-card": {
-          "type": "_product-card",
-          "name": "t:names.product_card",
-          "static": true,
+        "category_6B34yC": {
+          "type": "category",
           "settings": {
-            "product_card_gap": 4,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "product_card_gallery_677WP3": {
-              "type": "_product-card-gallery",
-              "name": "t:names.product_card_media",
-              "settings": {
-                "image_ratio": "portrait",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "product_title_YXxMTj": {
-              "type": "product-title",
-              "name": "t:names.product_title",
-              "settings": {
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 4,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "price_JQzVV4": {
-              "type": "price",
-              "name": "t:names.product_price",
-              "settings": {
-                "show_sale_price_first": true,
-                "show_installments": false,
-                "show_tax_info": false,
-                "type_preset": "h6",
-                "width": "100%",
-                "alignment": "left",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "color": "var(--color-foreground)",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "review_bVeXCA": {
-              "type": "review",
-              "name": "t:names.product_review_stars",
-              "settings": {
-                "stars_style": "shaded",
-                "show_number": true,
-                "rating_color": "primary",
-                "type_preset": "paragraph",
-                "width": "100%",
-                "alignment": "left"
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "product_card_gallery_677WP3",
-            "product_title_YXxMTj",
-            "price_JQzVV4",
-            "review_bVeXCA"
-          ]
+            "label": "Quran",
+            "sublabel": "",
+            "image": "shopify://shop_images/Brown_Leather_Quran_Front.jpg",
+            "link": "shopify://collections/holy-book",
+            "highlighted": false,
+            "badge": "new"
+          }
+        },
+        "category_ddtf8r": {
+          "type": "category",
+          "settings": {
+            "label": "Mugs",
+            "sublabel": "",
+            "image": "shopify://shop_images/HAJJ_Daily_reminder_Mug-1.jpg",
+            "link": "shopify://collections/mugs",
+            "highlighted": false,
+            "badge": ""
+          }
+        },
+        "category_bHhiez": {
+          "type": "category",
+          "settings": {
+            "label": "Ring",
+            "sublabel": "",
+            "image": "shopify://shop_images/ZikrRing-BlackGolden-InHand.jpg",
+            "link": "shopify://collections/hajj-package",
+            "highlighted": true,
+            "badge": ""
+          }
+        },
+        "category_6GxWkU": {
+          "type": "category",
+          "settings": {
+            "label": "Hijab",
+            "sublabel": "",
+            "image": "shopify://shop_images/DSC8140.jpg",
+            "link": "shopify://collections/hijab",
+            "highlighted": false,
+            "badge": ""
+          }
+        },
+        "category_wyKCgf": {
+          "type": "category",
+          "settings": {
+            "label": "Frame",
+            "sublabel": "",
+            "image": "shopify://shop_images/DSC8263.jpg",
+            "link": "",
+            "highlighted": false,
+            "badge": ""
+          }
+        },
+        "category_xbPMjW": {
+          "type": "category",
+          "settings": {
+            "label": "Attar",
+            "sublabel": "",
+            "image": "shopify://shop_images/DSC08951_2.jpg",
+            "link": "shopify://collections/attar-for-him",
+            "highlighted": false,
+            "badge": ""
+          }
+        },
+        "category_W6qAer": {
+          "type": "category",
+          "settings": {
+            "label": "Prayer Mat",
+            "sublabel": "",
+            "image": "shopify://shop_images/DSC5847.jpg",
+            "link": "shopify://collections/prayer-mat",
+            "highlighted": false,
+            "badge": ""
+          }
         }
       },
-      "name": "Featured collection",
+      "block_order": [
+        "category_xkG4TC",
+        "category_6B34yC",
+        "category_ddtf8r",
+        "category_bHhiez",
+        "category_6GxWkU",
+        "category_wyKCgf",
+        "category_xbPMjW",
+        "category_W6qAer"
+      ],
+      "name": "Bestseller Carousel",
       "settings": {
-        "collection": "all-gifts",
-        "layout_type": "carousel",
-        "carousel_on_mobile": true,
-        "max_products": 16,
-        "columns": 4,
+        "heading": "Your next bestseller awaits",
+        "heading_tag": "h2",
+        "heading_size": 48,
+        "heading_weight": "700",
+        "heading_align": "center",
+        "heading_italic": false,
+        "heading_tracking": -2,
+        "heading_gap": 40,
+        "max_width": 1280,
+        "section_padding_v": 56,
+        "section_padding_h": 24,
+        "card_size": "md",
+        "card_gap": 16,
+        "card_radius": 16,
+        "label_size": 14,
+        "image_fit": "contain",
+        "card_shadow": false,
+        "hover_lift": true,
+        "show_arrows": true,
+        "btn_size": 44,
+        "btn_shape": "rounded",
+        "show_dots": false,
+        "autoplay": false,
+        "autoplay_speed": 4,
         "mobile_columns": "2",
-        "mobile_card_size": "60cqw",
-        "columns_gap": 8,
-        "rows_gap": 24,
-        "icons_style": "arrow",
-        "icons_shape": "square",
-        "section_width": "page-width",
-        "horizontal_alignment": "flex-start",
-        "gap": 28,
-        "color_scheme": "scheme-1",
-        "padding-block-start": 48,
-        "padding-block-end": 48
+        "mobile_card_size": "sm",
+        "mobile_card_gap": 10,
+        "mobile_card_radius": 12,
+        "mobile_heading_size": 32,
+        "mobile_label_size": 12,
+        "mobile_padding_v": 32,
+        "mobile_padding_h": 16,
+        "mobile_btn_size": 34,
+        "mobile_hide_arrows": false,
+        "mobile_show_dots": true,
+        "mobile_hide_sublabel": false,
+        "mobile_autoplay": false,
+        "mobile_autoplay_speed": 3,
+        "section_bg_color": "#ffffff",
+        "heading_color": "#1a2e0d",
+        "accent_color": "#16a34a",
+        "card_bg_color": "#ffffff",
+        "card_border_color": "#e5e7eb",
+        "label_color": "#111827",
+        "sublabel_color": "#6b7280",
+        "btn_bg_color": "#1a2e0d",
+        "btn_icon_color": "#ffffff",
+        "dot_color": "#d1d5db",
+        "badge_bg_color": "#ef4444",
+        "badge_text_color": "#ffffff"
+      }
+    },
+    "occasion_carousel_Y8PbLe": {
+      "type": "occasion-carousel",
+      "blocks": {
+        "card_ppUXdq": {
+          "type": "card",
+          "settings": {
+            "card_image": "shopify://shop_images/rsz_for_her_package.jpg",
+            "card_label": "Shop by Occasion",
+            "card_badge": "",
+            "card_url": "shopify://collections/shop-by-occasion",
+            "card_new_tab": false
+          }
+        },
+        "card_MjHX3e": {
+          "type": "card",
+          "settings": {
+            "card_image": "shopify://shop_images/487039942_1220138912804181_4741929830682457056_n.jpg",
+            "card_label": "Shop by Recipient",
+            "card_badge": "",
+            "card_url": "shopify://collections/shop-by-recipient",
+            "card_new_tab": false
+          }
+        },
+        "card_X8nJtE": {
+          "type": "card",
+          "settings": {
+            "card_image": "shopify://shop_images/All_Colors_-_Flat.jpg",
+            "card_label": "Shop by Budget",
+            "card_badge": "",
+            "card_url": "shopify://collections/shop-by-budget",
+            "card_new_tab": false
+          }
+        },
+        "card_AXh34A": {
+          "type": "card",
+          "settings": {
+            "card_image": "shopify://shop_images/DSC5816.jpg",
+            "card_label": "Category and Interest",
+            "card_badge": "",
+            "card_url": "shopify://collections/category-and-interest",
+            "card_new_tab": false
+          }
+        }
+      },
+      "block_order": [
+        "card_ppUXdq",
+        "card_MjHX3e",
+        "card_X8nJtE",
+        "card_AXh34A"
+      ],
+      "name": "Occasion Carousel",
+      "settings": {
+        "section_full_width": false,
+        "section_max_width": 1280,
+        "section_bg_color": "#f5f0ea",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_left": 40,
+        "padding_right": 40,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "section_title": "Find gifts for every occasion",
+        "title_tag": "h2",
+        "title_position": "center",
+        "title_color": "#1a1a1a",
+        "title_font_size": 48,
+        "title_letter_spacing": 0,
+        "title_line_height": 130,
+        "title_font_weight": "600",
+        "title_font_style": "serif",
+        "title_gap": 24,
+        "show_nav_buttons": false,
+        "nav_position": "header",
+        "nav_btn_size": 38,
+        "nav_btn_radius": 50,
+        "nav_bg_color": "#ffffff",
+        "nav_border_color": "#cccccc",
+        "nav_icon_color": "#333333",
+        "show_dots": false,
+        "dot_inactive_color": "#cccccc",
+        "dot_active_color": "#333333",
+        "autoplay": false,
+        "autoplay_speed": 4,
+        "animation_speed": 400,
+        "cards_visible": 4,
+        "card_gap": 16,
+        "card_aspect_ratio": "4/5",
+        "card_bg_color": "#f5f0e8",
+        "card_border_width": 2,
+        "card_border_color": "#dddddd",
+        "card_hover_border_color": "#999999",
+        "card_border_radius": 10,
+        "card_image_bg": "#e0ddd8",
+        "card_hover_shadow": true,
+        "card_shadow_depth": 6,
+        "card_shadow_opacity": 10,
+        "card_hover_lift": false,
+        "card_hover_lift_px": 4,
+        "image_zoom_on_hover": true,
+        "image_zoom_scale": 104,
+        "zoom_speed": 350,
+        "card_label_style": "below",
+        "overlay_bg": "#00000061",
+        "card_label_color": "#1a1a1a",
+        "card_label_font_size": 18,
+        "card_label_weight": "600",
+        "card_label_align": "center",
+        "badge_bg": "#e53e3e",
+        "badge_text_color": "#ffffff",
+        "mobile_columns": 2,
+        "mobile_card_gap": 8,
+        "mobile_padding_top": 40,
+        "mobile_padding_bottom": 40,
+        "mobile_padding_left": 20,
+        "mobile_padding_right": 20,
+        "mobile_title_size": 36,
+        "mobile_hide_nav": false,
+        "mobile_show_dots": true,
+        "mobile_hide_sublabel": false
+      }
+    },
+    "gift_card_banner_AWqrJd": {
+      "type": "gift-card-banner",
+      "disabled": true,
+      "name": "Gift Card Banner",
+      "settings": {
+        "banner_height": 300,
+        "left_bg_color": "#3d6457",
+        "heading": "If they're hard to shop for",
+        "heading_size": 32,
+        "heading_color": "#ffffff",
+        "subheading": "Send an e-gift card straight to their inbox.",
+        "subheading_size": 16,
+        "subheading_color": "#d4e8e1",
+        "button_label": "Shop e-gift cards",
+        "button_url": "",
+        "button_bg_color": "#ffffff",
+        "button_text_color": "#3d6457",
+        "button_border_color": "#ffffff",
+        "button_hover_bg_color": "#3d6457",
+        "button_hover_text_color": "#ffffff",
+        "right_bg_color": "#d4b896",
+        "card_image": "shopify://shop_images/rsz_for_her_package.jpg"
       }
     },
     "whats_new_today_LHWJya": {
@@ -393,7 +486,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<h3>Top Collections</h3>",
+                "text": "<h2>Top Collections</h2>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -518,242 +611,115 @@
         "padding-block-end": 24
       }
     },
-    "section_FYEV9C": {
-      "type": "section",
+    "deal_of_the_day_section_6U3tLU": {
+      "type": "deal-of-the-day-section",
       "blocks": {
-        "group_FgC8bz": {
-          "type": "group",
+        "image_aLfa6L": {
+          "type": "image",
           "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "space-between",
-            "gap": 32,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fill",
-            "custom_height": 100,
-            "inherit_color_scheme": false,
-            "color_scheme": "scheme-5",
-            "background_media": "image",
-            "video_position": "cover",
-            "background_image": "shopify://shop_images/For_her_package_Mobile_Banner.jpg",
-            "background_image_position": "cover",
-            "background_image_position_mobile": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "shopify://collections/all-gifts",
-            "open_in_new_tab": false,
-            "placeholder": "hero-apparel-2",
-            "padding-block-start": 40,
-            "padding-block-end": 40,
-            "padding-inline-start": 40,
-            "padding-inline-end": 40
-          },
-          "blocks": {
-            "spacer_WdCkxR": {
-              "type": "spacer",
-              "settings": {
-                "size": "pixel",
-                "percent_size": 100,
-                "pixel_size": 16,
-                "custom_mobile_size": false,
-                "size_mobile": "percent",
-                "percent_size_mobile": 100,
-                "pixel_size_mobile": 120
-              },
-              "blocks": {}
-            },
-            "text_yJhDtT": {
-              "type": "text",
-              "settings": {
-                "text": "<h3>New arrivals</h3>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "h3",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "button_wVkaLX": {
-              "type": "button",
-              "settings": {
-                "label": "Shop now",
-                "link": "shopify://collections/all-gifts",
-                "open_in_new_tab": false,
-                "style_class": "link",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "spacer_WdCkxR",
-            "text_yJhDtT",
-            "button_wVkaLX"
-          ]
+            "image": "shopify://shop_images/HAJJ_Daily_reminder_Mug-1.jpg",
+            "image_alt": "Product image"
+          }
         },
-        "group_bATVAQ": {
-          "type": "group",
+        "image_X8x6DX": {
+          "type": "image",
           "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "space-between",
-            "gap": 32,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fill",
-            "custom_height": 100,
-            "inherit_color_scheme": false,
-            "color_scheme": "scheme-5",
-            "background_media": "image",
-            "video_position": "cover",
-            "background_image": "shopify://shop_images/E.jpg",
-            "background_image_position": "cover",
-            "background_image_position_mobile": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "shopify://collections/cards",
-            "open_in_new_tab": false,
-            "placeholder": "hero-apparel-1",
-            "padding-block-start": 40,
-            "padding-block-end": 40,
-            "padding-inline-start": 40,
-            "padding-inline-end": 40
-          },
-          "blocks": {
-            "spacer_eHB9p7": {
-              "type": "spacer",
-              "settings": {
-                "size": "pixel",
-                "percent_size": 100,
-                "pixel_size": 16,
-                "custom_mobile_size": false,
-                "size_mobile": "percent",
-                "percent_size_mobile": 100,
-                "pixel_size_mobile": 120
-              },
-              "blocks": {}
-            },
-            "text_b8kzKJ": {
-              "type": "text",
-              "settings": {
-                "text": "<h3>Bestsellers</h3>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "h3",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "button_YBVEKf": {
-              "type": "button",
-              "settings": {
-                "label": "Shop now",
-                "link": "shopify://collections/cards",
-                "open_in_new_tab": false,
-                "style_class": "link",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "spacer_eHB9p7",
-            "text_b8kzKJ",
-            "button_YBVEKf"
-          ]
+            "image": "shopify://shop_images/DSC4589.jpg",
+            "image_alt": "Product image"
+          }
+        },
+        "image_66rbtX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Fajr_Daily_Reminder_Mug-4.jpg",
+            "image_alt": "Product image"
+          }
+        },
+        "image_PztU3D": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Father_Mug-1.jpg",
+            "image_alt": "Product image"
+          }
+        },
+        "image_rGmRqx": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/DSC5665.jpg",
+            "image_alt": "Product image"
+          }
+        },
+        "image_8YpmGb": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Baby_Girl_Mug-1.jpg",
+            "image_alt": "Product image"
+          }
+        },
+        "image_ewVXin": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Mother_Mug-4.jpg",
+            "image_alt": "Product image"
+          }
+        },
+        "image_L9LQNA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sister_Mug-4.jpg",
+            "image_alt": "Product image"
+          }
         }
       },
       "block_order": [
-        "group_FgC8bz",
-        "group_bATVAQ"
+        "image_aLfa6L",
+        "image_X8x6DX",
+        "image_66rbtX",
+        "image_PztU3D",
+        "image_rGmRqx",
+        "image_8YpmGb",
+        "image_ewVXin",
+        "image_L9LQNA"
       ],
-      "disabled": true,
-      "name": "t:names.split_showcase",
+      "name": "Deal of the Day",
       "settings": {
-        "content_direction": "row",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 0,
-        "section_width": "full-width",
-        "section_height": "large",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 0,
-        "padding-block-end": 0
+        "section_bg_color": "#f5f0e8",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_left": 20,
+        "padding_right": 20,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "card_bg_color": "#ffffff",
+        "card_max_width": 900,
+        "card_border_radius": 20,
+        "card_shadow": true,
+        "image_border_radius": 14,
+        "slide_interval": 1600,
+        "deal_label_bold": "Deal",
+        "deal_label": "of the Day",
+        "heading_color": "#e0392d",
+        "heading_rest_color": "#1a2e4a",
+        "heading_font_size": 48,
+        "badge_text": "UP TO 70% OFF",
+        "badge_bg_color": "#fde8e6",
+        "badge_text_color": "#c0392b",
+        "product_title": "Mugs",
+        "title_color": "#1a2e4a",
+        "title_font_size": 28,
+        "sale_price": "",
+        "sale_price_color": "#c0392b",
+        "compare_price": "",
+        "star_rating": 5,
+        "star_color": "#f5a623",
+        "review_count": "25",
+        "button_text": "SHOP NOW",
+        "button_url": "shopify://collections/mugs",
+        "button_bg_color": "#f5f0e8",
+        "button_text_color": "#000000",
+        "button_border_radius": 10,
+        "button_font_size": 16,
+        "button_new_tab": false
       }
     },
     "section_Li6BNn": {
@@ -1051,157 +1017,6 @@
         "padding-block-end": 40
       }
     },
-    "section_YWf4TQ": {
-      "type": "section",
-      "blocks": {
-        "video_84BPnb": {
-          "type": "video",
-          "name": "t:names.video",
-          "settings": {
-            "source": "uploaded",
-            "video": "shopify://files/videos/Product Video 02 Website.mp4",
-            "video_url": "",
-            "video_autoplay": true,
-            "video_loop": true,
-            "alt": "",
-            "custom_width": 100,
-            "custom_width_mobile": 100,
-            "aspect_ratio": "16/9",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "group_cayYhJ": {
-          "type": "group",
-          "name": "t:names.caption",
-          "settings": {
-            "content_direction": "row",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "center",
-            "vertical_alignment": "center",
-            "align_baseline": true,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 12,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "background_image_position_mobile": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "",
-            "open_in_new_tab": false,
-            "placeholder": "",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "text_rnFjDJ": {
-              "type": "text",
-              "name": "t:names.text",
-              "disabled": true,
-              "settings": {
-                "text": "<p>Take a look behind the scenes of our latest product launch.</p>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "button_ancQYK": {
-              "type": "button",
-              "name": "t:names.button",
-              "settings": {
-                "label": "Discover the collection",
-                "link": "shopify://collections/eid-cards",
-                "open_in_new_tab": false,
-                "style_class": "button-secondary",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_rnFjDJ",
-            "button_ancQYK"
-          ]
-        }
-      },
-      "block_order": [
-        "video_84BPnb",
-        "group_cayYhJ"
-      ],
-      "disabled": true,
-      "name": "t:names.video_section",
-      "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 16,
-        "section_width": "page-width",
-        "section_height": "small",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 32,
-        "padding-block-end": 32
-      }
-    },
     "spotlight_P8UmjN": {
       "type": "spotlight",
       "blocks": {
@@ -1330,7 +1145,7 @@
         "heading": "SPOTLIGHT",
         "heading_tag": "h2",
         "subheading": "Classic silhouettes and cutting-edge innovation to build your game from the ground up.",
-        "title_font_size": 60,
+        "title_font_size": 48,
         "title_font_weight": "900",
         "subheading_font_size": 15,
         "label_font_size": 15,
@@ -1342,385 +1157,11 @@
         "mobile_limit": 6,
         "show_see_all": true,
         "see_all_label": "See All",
-        "section_width": "page-width",
+        "section_width": "custom",
         "custom_width": 1000,
         "color_scheme": "",
         "padding_top": 60,
         "padding_bottom": 60
-      }
-    },
-    "collection_links_TgT84W": {
-      "type": "collection-links",
-      "blocks": {
-        "link": {
-          "type": "_collection-link",
-          "static": true,
-          "settings": {
-            "show_count": true
-          },
-          "blocks": {
-            "title": {
-              "type": "_inline-collection-title",
-              "name": "t:names.title",
-              "static": true,
-              "settings": {
-                "font": "var(--font-subheading--family)",
-                "weight": "",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none"
-              },
-              "blocks": {}
-            },
-            "image": {
-              "type": "_image",
-              "static": true,
-              "settings": {
-                "height": "large",
-                "ratio": "square",
-                "border_radius": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": []
-        }
-      },
-      "disabled": true,
-      "name": "t:names.collection_links_spotlight",
-      "settings": {
-        "collection_list": [
-          "all-gifts",
-          "cards",
-          "essentials",
-          "frames",
-          "mugs",
-          "notebooks",
-          "prayer-mat"
-        ],
-        "layout": "spotlight",
-        "section_width": "page-width",
-        "alignment": "center",
-        "image_position": "right",
-        "color_scheme": "",
-        "padding-block-start": 40,
-        "padding-block-end": 40
-      }
-    },
-    "layered_slideshow_DPPREw": {
-      "type": "layered-slideshow",
-      "blocks": {
-        "layered_slide_txf89P": {
-          "type": "_layered-slide",
-          "settings": {
-            "media_type_1": "image",
-            "image_1": "shopify://shop_images/rsz_for_her_package.jpg",
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-end",
-            "gap": 12,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "toggle_overlay": true,
-            "overlay_color": "rgba(0,0,0,0)",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 32,
-            "padding-block-end": 32,
-            "padding-inline-start": 32,
-            "padding-inline-end": 32
-          },
-          "blocks": {
-            "text_awNJ4b": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<h1>Deen Delight Box</h1>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h2",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_PQcyBX": {
-              "type": "text",
-              "disabled": true,
-              "settings": {
-                "text": "<p>Introducing our latest products, made especially for the season. Shop your favorites before they're gone!</p>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "button_9C9nxh": {
-              "type": "button",
-              "settings": {
-                "label": "Shop now",
-                "link": "shopify://products/deen-delight-box",
-                "open_in_new_tab": false,
-                "style_class": "button-secondary",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_awNJ4b",
-            "text_PQcyBX",
-            "button_9C9nxh"
-          ]
-        },
-        "layered_slide_AWygm9": {
-          "type": "_layered-slide",
-          "settings": {
-            "media_type_1": "image",
-            "image_1": "shopify://shop_images/da6be13d-Hajj-Card-Bangla-Website-DSC06299.webp",
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-end",
-            "gap": 12,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 32,
-            "padding-block-end": 32,
-            "padding-inline-start": 32,
-            "padding-inline-end": 32
-          },
-          "blocks": {
-            "text_Hk6UQA": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<h3>Hajj Dua Card</h3>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h2",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_6hDiz4": {
-              "type": "text",
-              "disabled": true,
-              "settings": {
-                "text": "<p>Discover the bestsellers that have captured the hearts of our customers with their perfect blend of functionality and style.</p>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "button_nBzUyK": {
-              "type": "button",
-              "settings": {
-                "label": "Shop now",
-                "link": "shopify://products/hajj-dua-card-version-2",
-                "open_in_new_tab": false,
-                "style_class": "button-secondary",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_Hk6UQA",
-            "text_6hDiz4",
-            "button_nBzUyK"
-          ]
-        },
-        "layered_slide_fnFGFJ": {
-          "type": "_layered-slide",
-          "settings": {
-            "media_type_1": "image",
-            "image_1": "shopify://shop_images/Family_Tree_Series_reduced.jpg",
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-end",
-            "gap": 12,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 32,
-            "padding-block-end": 32,
-            "padding-inline-start": 32,
-            "padding-inline-end": 32
-          },
-          "blocks": {
-            "text_baBNCp": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<h3>The Barakah Family Set Gift Box</h3>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h2",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_QUAfaT": {
-              "type": "text",
-              "disabled": true,
-              "settings": {
-                "text": "<p>Discover our curated collection featuring hand-picked favorites that blend style and quality.</p>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "button_gax4eR": {
-              "type": "button",
-              "settings": {
-                "label": "Shop now",
-                "link": "shopify://products/the-barakah-family-set-gift-box",
-                "open_in_new_tab": false,
-                "style_class": "button-secondary",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_baBNCp",
-            "text_QUAfaT",
-            "button_gax4eR"
-          ]
-        }
-      },
-      "block_order": [
-        "layered_slide_txf89P",
-        "layered_slide_AWygm9",
-        "layered_slide_fnFGFJ"
-      ],
-      "disabled": true,
-      "name": "t:names.layered_slideshow",
-      "settings": {
-        "section_width": "page-width",
-        "height": "medium",
-        "corner_radius": 0,
-        "border_width": 1,
-        "drop_shadow": false,
-        "color_scheme": "scheme-6",
-        "padding-block-start": 40,
-        "padding-block-end": 40
       }
     },
     "section_refLEF": {
@@ -1796,7 +1237,7 @@
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
-                "type_preset": "h3",
+                "type_preset": "h2",
                 "font": "var(--font-body--family)",
                 "font_size": "1rem",
                 "line_height": "normal",
@@ -1894,436 +1335,6 @@
         "padding-block-end": 40
       }
     },
-    "product_list_fzXwKh": {
-      "type": "product-list",
-      "blocks": {
-        "static-header": {
-          "type": "_product-list-content",
-          "name": "t:names.header",
-          "static": true,
-          "settings": {
-            "content_direction": "row",
-            "vertical_on_mobile": false,
-            "horizontal_alignment": "space-between",
-            "vertical_alignment": "flex-end",
-            "align_baseline": true,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 12,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "product_list_text_QXw48E": {
-              "type": "_product-list-text",
-              "name": "t:names.collection_title",
-              "settings": {
-                "text": "<h3>{{ closest.collection.title }}</h3>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h4",
-                "font": "var(--font-body--family)",
-                "font_size": "",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "product_list_button_MLhQnm": {
-              "type": "_product-list-button",
-              "name": "t:names.product_list_button",
-              "settings": {
-                "label": "View all",
-                "open_in_new_tab": false,
-                "style_class": "link",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "product_list_text_QXw48E",
-            "product_list_button_MLhQnm"
-          ]
-        },
-        "static-product-card": {
-          "type": "_product-card",
-          "name": "t:names.product_card",
-          "static": true,
-          "settings": {
-            "product_card_gap": 4,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "product_card_gallery_GN6j6K": {
-              "type": "_product-card-gallery",
-              "name": "t:names.product_card_media",
-              "settings": {
-                "image_ratio": "portrait",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "product_title_6kr4fR": {
-              "type": "product-title",
-              "name": "t:names.product_title",
-              "settings": {
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 4,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "price_JbKmtx": {
-              "type": "price",
-              "name": "t:names.product_price",
-              "settings": {
-                "show_sale_price_first": true,
-                "show_installments": false,
-                "show_tax_info": false,
-                "type_preset": "h6",
-                "width": "100%",
-                "alignment": "left",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "color": "var(--color-foreground)",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "review_gx3MCb": {
-              "type": "review",
-              "name": "t:names.product_review_stars",
-              "settings": {
-                "stars_style": "shaded",
-                "show_number": true,
-                "rating_color": "primary",
-                "type_preset": "paragraph",
-                "width": "100%",
-                "alignment": "left"
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "product_card_gallery_GN6j6K",
-            "product_title_6kr4fR",
-            "price_JbKmtx",
-            "review_gx3MCb"
-          ]
-        }
-      },
-      "disabled": true,
-      "name": "Featured collection",
-      "settings": {
-        "collection": "mugs",
-        "layout_type": "carousel",
-        "carousel_on_mobile": true,
-        "max_products": 16,
-        "columns": 4,
-        "mobile_columns": "2",
-        "mobile_card_size": "60cqw",
-        "columns_gap": 8,
-        "rows_gap": 24,
-        "icons_style": "arrow",
-        "icons_shape": "square",
-        "section_width": "page-width",
-        "horizontal_alignment": "flex-start",
-        "gap": 28,
-        "color_scheme": "scheme-1",
-        "padding-block-start": 48,
-        "padding-block-end": 48
-      }
-    },
-    "slideshow_HgwcCh": {
-      "type": "slideshow",
-      "blocks": {
-        "slide_d7Tkij": {
-          "type": "_slide",
-          "settings": {
-            "media_type_1": "image",
-            "image_1": "shopify://shop_images/The_heads_of_the_family_-_Mug_package_-_Desktop_Banner_reduced.jpg",
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 12,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 48,
-            "padding-block-end": 48,
-            "padding-inline-start": 48,
-            "padding-inline-end": 48
-          },
-          "blocks": {
-            "text_TBtJfM": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<h3>New arrivals</h3>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_Pj7xxF": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Introducing our latest products, made especially for the season. Shop your favorites before they're gone!</p>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 20,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "button_xRLBwC": {
-              "type": "button",
-              "settings": {
-                "label": "Shop now",
-                "link": "shopify://collections/mugs",
-                "open_in_new_tab": false,
-                "style_class": "button-secondary",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_TBtJfM",
-            "text_Pj7xxF",
-            "button_xRLBwC"
-          ]
-        },
-        "slide_wkiaii": {
-          "type": "_slide",
-          "settings": {
-            "media_type_1": "image",
-            "image_1": "shopify://shop_images/Dates_Dessert_Desktop_3200x1374_eedc9d2c-b3d9-42d4-950a-cccad57c196a.jpg",
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 12,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 48,
-            "padding-block-end": 48,
-            "padding-inline-start": 48,
-            "padding-inline-end": 48
-          },
-          "blocks": {
-            "text_MkDE3J": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<h2>Bestsellers</h2>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_AiAQ8Y": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Discover the bestsellers that have captured the hearts of our customers with their perfect blend of functionality and style.</p>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 20,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "button_NFdYW8": {
-              "type": "button",
-              "settings": {
-                "label": "Shop now",
-                "link": "shopify://products/assorted-datebox",
-                "open_in_new_tab": false,
-                "style_class": "button-secondary",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_MkDE3J",
-            "text_AiAQ8Y",
-            "button_NFdYW8"
-          ]
-        }
-      },
-      "block_order": [
-        "slide_d7Tkij",
-        "slide_wkiaii"
-      ],
-      "name": "t:names.slideshow_inset",
-      "settings": {
-        "display_mode": "full_frame",
-        "section_width": "full-width",
-        "full_frame_on_mobile": true,
-        "slideshow_gap": 18,
-        "corner_radius": 20,
-        "slide_height": "large",
-        "content_position": "below-media",
-        "color_scheme": "",
-        "icons_style": "arrows_large",
-        "icons_shape": "none",
-        "slideshow_controls_style": "none",
-        "autoplay": false,
-        "autoplay_speed": 4,
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
-    },
     "product_hotspots_h7iUmN": {
       "type": "product-hotspots",
       "blocks": {
@@ -2374,7 +1385,7 @@
             "width": "fit-content",
             "max_width": "none",
             "alignment": "left",
-            "type_preset": "h4",
+            "type_preset": "h2",
             "font": "var(--font-body--family)",
             "font_size": "1rem",
             "line_height": "normal",
@@ -2416,215 +1427,6 @@
         "product_price_preset": "",
         "padding-block-start": 40,
         "padding-block-end": 40
-      }
-    },
-    "product_list_kFAbth": {
-      "type": "product-list",
-      "blocks": {
-        "static-header": {
-          "type": "_product-list-content",
-          "name": "t:names.header",
-          "static": true,
-          "settings": {
-            "content_direction": "row",
-            "vertical_on_mobile": false,
-            "horizontal_alignment": "space-between",
-            "vertical_alignment": "flex-end",
-            "align_baseline": true,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 12,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "product_list_text_EyycYr": {
-              "type": "_product-list-text",
-              "name": "t:names.collection_title",
-              "settings": {
-                "text": "<h3>{{ closest.collection.title }}</h3>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h4",
-                "font": "var(--font-body--family)",
-                "font_size": "",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "product_list_button_eFgzg3": {
-              "type": "_product-list-button",
-              "name": "t:names.product_list_button",
-              "settings": {
-                "label": "View all",
-                "open_in_new_tab": false,
-                "style_class": "link",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "product_list_text_EyycYr",
-            "product_list_button_eFgzg3"
-          ]
-        },
-        "static-product-card": {
-          "type": "_product-card",
-          "name": "t:names.product_card",
-          "static": true,
-          "settings": {
-            "product_card_gap": 4,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "product_card_gallery_tWejqC": {
-              "type": "_product-card-gallery",
-              "name": "t:names.product_card_media",
-              "settings": {
-                "image_ratio": "portrait",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "product_title_egKDVw": {
-              "type": "product-title",
-              "name": "t:names.product_title",
-              "settings": {
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 4,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "price_LK8Tpc": {
-              "type": "price",
-              "name": "t:names.product_price",
-              "settings": {
-                "show_sale_price_first": true,
-                "show_installments": false,
-                "show_tax_info": false,
-                "type_preset": "h6",
-                "width": "100%",
-                "alignment": "left",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "color": "var(--color-foreground)",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "review_G8n7c6": {
-              "type": "review",
-              "name": "t:names.product_review_stars",
-              "settings": {
-                "stars_style": "shaded",
-                "show_number": true,
-                "rating_color": "primary",
-                "type_preset": "paragraph",
-                "width": "100%",
-                "alignment": "left"
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "product_card_gallery_tWejqC",
-            "product_title_egKDVw",
-            "price_LK8Tpc",
-            "review_G8n7c6"
-          ]
-        }
-      },
-      "disabled": true,
-      "name": "Featured collection",
-      "settings": {
-        "collection": "dua-cards",
-        "layout_type": "carousel",
-        "carousel_on_mobile": true,
-        "max_products": 16,
-        "columns": 4,
-        "mobile_columns": "2",
-        "mobile_card_size": "60cqw",
-        "columns_gap": 8,
-        "rows_gap": 24,
-        "icons_style": "arrow",
-        "icons_shape": "square",
-        "section_width": "page-width",
-        "horizontal_alignment": "flex-start",
-        "gap": 28,
-        "color_scheme": "scheme-1",
-        "padding-block-start": 48,
-        "padding-block-end": 48
       }
     },
     "marquee_pxQxYL": {
@@ -2671,20 +1473,16 @@
   },
   "order": [
     "hero_jVaWmY",
-    "product_list_fa6P9H",
+    "bestseller_carousel_bgNiCU",
+    "occasion_carousel_Y8PbLe",
+    "gift_card_banner_AWqrJd",
     "whats_new_today_LHWJya",
     "collection_list_MJkqHe",
-    "section_FYEV9C",
+    "deal_of_the_day_section_6U3tLU",
     "section_Li6BNn",
-    "section_YWf4TQ",
     "spotlight_P8UmjN",
-    "collection_links_TgT84W",
-    "layered_slideshow_DPPREw",
     "section_refLEF",
-    "product_list_fzXwKh",
-    "slideshow_HgwcCh",
     "product_hotspots_h7iUmN",
-    "product_list_kFAbth",
     "marquee_pxQxYL"
   ]
 }

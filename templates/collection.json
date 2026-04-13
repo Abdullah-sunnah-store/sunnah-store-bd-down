@@ -6,7 +6,8 @@
  * or related systems. Please exercise caution as any changes
  * made to this file may be overwritten.
  * ------------------------------------------------------------
- */{
+ */
+{
   "sections": {
     "section": {
       "type": "section",
@@ -95,6 +96,100 @@
         "gradient_direction": "to top",
         "padding-block-start": 48,
         "padding-block-end": 48
+      }
+    },
+    "collection_pills_xyLyqH": {
+      "type": "collection-pills",
+      "blocks": {
+        "item_yHPY4L": {
+          "type": "item",
+          "settings": {
+            "collection": "",
+            "label": "baby gifts (0-12 mo.)",
+            "link": ""
+          }
+        },
+        "item_LrK33T": {
+          "type": "item",
+          "settings": {
+            "collection": "",
+            "label": "school-aged gifts",
+            "link": ""
+          }
+        },
+        "item_WCExFU": {
+          "type": "item",
+          "settings": {
+            "collection": "",
+            "label": "preschooler gifts",
+            "link": ""
+          }
+        },
+        "item_HthGYF": {
+          "type": "item",
+          "settings": {
+            "collection": "",
+            "label": "toddler gifts (1-3)",
+            "link": ""
+          }
+        },
+        "item_KthHBk": {
+          "type": "item",
+          "settings": {
+            "collection": "",
+            "label": "tween gifts (8-12)",
+            "link": ""
+          }
+        },
+        "item_6HaeMp": {
+          "type": "item",
+          "settings": {
+            "collection": "",
+            "label": "gifts for all ages",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_yHPY4L",
+        "item_LrK33T",
+        "item_WCExFU",
+        "item_HthGYF",
+        "item_KthHBk",
+        "item_6HaeMp"
+      ],
+      "name": "Collection Pills",
+      "settings": {
+        "show_heading": false,
+        "show_arrows": false,
+        "show_thumbnails": true,
+        "heading": "shop by age",
+        "heading_tag": "h2",
+        "heading_font_size": 28,
+        "heading_font_weight": "400",
+        "heading_style": "italic",
+        "heading_color": "#5a9e7c",
+        "pill_background": "#e5e5e5",
+        "label_color": "#1a1a1a",
+        "pill_border_radius": 10,
+        "thumbnail_size": 56,
+        "thumb_border_radius": 8,
+        "card_gap": 12,
+        "label_font_size": 14,
+        "label_font_weight": "400",
+        "label_max_chars": 20,
+        "active_style": "outline",
+        "active_pill_bg": "#1a4a3a",
+        "active_label_color": "#000000",
+        "active_border_color": "#1a4a3a",
+        "active_border_width": 2,
+        "active_label_weight": "700",
+        "active_thumb_radius": 8,
+        "active_shadow": false,
+        "section_width": "page-width",
+        "color_scheme": "",
+        "padding-block-start": 24,
+        "padding-block-end": 24
       }
     },
     "main": {
@@ -214,6 +309,8 @@
         "layout_type": "grid",
         "product_card_size": "medium",
         "mobile_product_card_size": "small",
+        "enable_infinite_scroll": true,
+        "products_per_page": 24,
         "product_grid_width": "centered",
         "full_width_on_mobile": true,
         "columns_gap_horizontal": 16,
@@ -228,6 +325,7 @@
   },
   "order": [
     "section",
+    "collection_pills_xyLyqH",
     "main"
   ]
 }
