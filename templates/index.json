@@ -276,62 +276,172 @@
         "badge_text_color": "#ffffff"
       }
     },
-    "occasion_carousel_Y8PbLe": {
+    "collection_list_grid_zfnXbF": {
+      "type": "collection-list-grid",
+      "blocks": {
+        "column_DzjiJR": {
+          "type": "column",
+          "settings": {
+            "parent_collection": "shop-by-occasion",
+            "fallback_title": "Shop by Occasion",
+            "column_bg": "#1a4a3a",
+            "title_color": "#ffffff",
+            "col_1": "",
+            "col_2": "eid",
+            "col_3": "eid-al-adha",
+            "col_4": "nikah",
+            "col_5": "new-baby",
+            "col_6": "graduation",
+            "col_7": "birthday",
+            "col_8": "",
+            "col_9": "",
+            "col_10": ""
+          }
+        },
+        "column_tih6TB": {
+          "type": "column",
+          "settings": {
+            "parent_collection": "shop-by-recipient",
+            "fallback_title": "shop by recipient",
+            "column_bg": "#1a4a3a",
+            "title_color": "#ffffff",
+            "col_1": "for-him",
+            "col_2": "for-her",
+            "col_3": "for-parents-1",
+            "col_4": "for-children",
+            "col_5": "for-the-home",
+            "col_6": "corporate",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "",
+            "col_10": ""
+          }
+        },
+        "column_M3pnG6": {
+          "type": "column",
+          "settings": {
+            "parent_collection": "shop-by-budget",
+            "fallback_title": "shop by budget",
+            "column_bg": "#1a4a3a",
+            "title_color": "#ffffff",
+            "col_1": "under-1-500",
+            "col_2": "1-500-5-000",
+            "col_3": "5-000-15-000",
+            "col_4": "luxury-15-000",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "",
+            "col_10": ""
+          }
+        },
+        "column_dgDmfC": {
+          "type": "column",
+          "settings": {
+            "parent_collection": "category-and-interest",
+            "fallback_title": "Shop by",
+            "column_bg": "#1a4a3a",
+            "title_color": "#ffffff",
+            "col_1": "hero-gift-box",
+            "col_2": "eid-edit-2026",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "",
+            "col_10": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_DzjiJR",
+        "column_tih6TB",
+        "column_M3pnG6",
+        "column_dgDmfC"
+      ],
+      "name": "Collection List Grid",
+      "settings": {
+        "columns": 4,
+        "mobile_columns": 2,
+        "column_gap": 16,
+        "mobile_gap": 12,
+        "max_width": 1280,
+        "card_radius": 10,
+        "card_padding": 28,
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_left": 20,
+        "padding_right": 20,
+        "section_bg": "#f5f0e8",
+        "link_color": "#ffffff",
+        "title_font_size": 15,
+        "title_font_weight": "700",
+        "title_transform": "uppercase",
+        "title_font_family": "inherit",
+        "title_bottom_gap": 20,
+        "link_font_size": 14,
+        "link_gap": 10,
+        "link_font_family": "inherit"
+      }
+    },
+    "occasion_carousel_T4UVCz": {
       "type": "occasion-carousel",
       "blocks": {
-        "card_ppUXdq": {
+        "card_LGj4Fk": {
           "type": "card",
           "settings": {
-            "card_image": "shopify://shop_images/rsz_for_her_package.jpg",
-            "card_label": "Shop by Occasion",
+            "card_image": "shopify://shop_images/BlushRushBouquet.webp",
+            "card_label": "Flower",
             "card_badge": "",
-            "card_url": "shopify://collections/shop-by-occasion",
+            "card_url": "",
             "card_new_tab": false
           }
         },
-        "card_MjHX3e": {
+        "card_aMPiAD": {
           "type": "card",
           "settings": {
-            "card_image": "shopify://shop_images/487039942_1220138912804181_4741929830682457056_n.jpg",
-            "card_label": "Shop by Recipient",
+            "card_image": "shopify://shop_images/Dubai-Chocolate-Bar-Dark-Chocolate-21SQ1200.jpg",
+            "card_label": "Chocolate",
             "card_badge": "",
-            "card_url": "shopify://collections/shop-by-recipient",
+            "card_url": "",
             "card_new_tab": false
           }
         },
-        "card_X8nJtE": {
+        "card_Ynjwhh": {
           "type": "card",
           "settings": {
-            "card_image": "shopify://shop_images/All_Colors_-_Flat.jpg",
-            "card_label": "Shop by Budget",
+            "card_image": "shopify://shop_images/Ayatul_Kursi_Arabic_Floral_Frame.jpg",
+            "card_label": "Frame",
             "card_badge": "",
-            "card_url": "shopify://collections/shop-by-budget",
+            "card_url": "shopify://collections/frames",
             "card_new_tab": false
           }
         },
-        "card_AXh34A": {
+        "card_pk3BQ6": {
           "type": "card",
           "settings": {
-            "card_image": "shopify://shop_images/DSC5816.jpg",
-            "card_label": "Category and Interest",
+            "card_label": "Coming  soon",
             "card_badge": "",
-            "card_url": "shopify://collections/category-and-interest",
+            "card_url": "",
             "card_new_tab": false
           }
         }
       },
       "block_order": [
-        "card_ppUXdq",
-        "card_MjHX3e",
-        "card_X8nJtE",
-        "card_AXh34A"
+        "card_LGj4Fk",
+        "card_aMPiAD",
+        "card_Ynjwhh",
+        "card_pk3BQ6"
       ],
-      "name": "Occasion Carousel",
+      "name": "Gift Category Slider",
       "settings": {
         "section_full_width": false,
         "section_max_width": 1280,
         "section_bg_color": "#f5f0ea",
-        "padding_top": 80,
+        "padding_top": 40,
         "padding_bottom": 80,
         "padding_left": 40,
         "padding_right": 40,
@@ -344,8 +454,8 @@
         "title_font_size": 48,
         "title_letter_spacing": 0,
         "title_line_height": 130,
-        "title_font_weight": "600",
-        "title_font_style": "serif",
+        "title_font_weight": "700",
+        "title_font_style": "'Cormorant', serif",
         "title_gap": 24,
         "show_nav_buttons": false,
         "nav_position": "header",
@@ -363,15 +473,15 @@
         "cards_visible": 4,
         "card_gap": 16,
         "card_aspect_ratio": "4/5",
-        "card_bg_color": "#f5f0e8",
+        "card_bg_color": "#ffffff",
         "card_border_width": 2,
         "card_border_color": "#dddddd",
         "card_hover_border_color": "#999999",
         "card_border_radius": 10,
         "card_image_bg": "#e0ddd8",
-        "card_hover_shadow": true,
+        "card_hover_shadow": false,
         "card_shadow_depth": 6,
-        "card_shadow_opacity": 10,
+        "card_shadow_opacity": 18,
         "card_hover_lift": false,
         "card_hover_lift_px": 4,
         "image_zoom_on_hover": true,
@@ -380,17 +490,19 @@
         "card_label_style": "below",
         "overlay_bg": "#00000061",
         "card_label_color": "#1a1a1a",
+        "card_label_underline_color": "#1a4a3a",
+        "card_label_underline_thickness": 3,
         "card_label_font_size": 18,
-        "card_label_weight": "600",
+        "card_label_weight": "700",
         "card_label_align": "center",
         "badge_bg": "#e53e3e",
         "badge_text_color": "#ffffff",
         "mobile_columns": 2,
-        "mobile_card_gap": 8,
-        "mobile_padding_top": 40,
-        "mobile_padding_bottom": 40,
-        "mobile_padding_left": 20,
-        "mobile_padding_right": 20,
+        "mobile_card_gap": 12,
+        "mobile_padding_top": 24,
+        "mobile_padding_bottom": 24,
+        "mobile_padding_left": 16,
+        "mobile_padding_right": 16,
         "mobile_title_size": 36,
         "mobile_hide_nav": false,
         "mobile_show_dots": true,
@@ -581,6 +693,7 @@
       "block_order": [
         "group_NdhaLC"
       ],
+      "disabled": true,
       "name": "t:names.collections_bento",
       "settings": {
         "collection_list": [
@@ -609,6 +722,45 @@
         "color_scheme": "",
         "padding-block-start": 24,
         "padding-block-end": 24
+      }
+    },
+    "gifts_keep_giving_4fqeye": {
+      "type": "gifts-keep-giving",
+      "blocks": {
+        "image_card_FXYzwR": {
+          "type": "image_card",
+          "settings": {
+            "image": "shopify://shop_images/BlushRushBouquet.webp",
+            "label": "FLOWER",
+            "link": "shopify://collections/all"
+          }
+        },
+        "image_card_wzhmw7": {
+          "type": "image_card",
+          "settings": {
+            "image": "shopify://shop_images/blogger-image-769783981.jpg",
+            "label": "CHOCOLATE",
+            "link": "shopify://collections/all-gifts"
+          }
+        }
+      },
+      "block_order": [
+        "image_card_FXYzwR",
+        "image_card_wzhmw7"
+      ],
+      "name": "Gifts Keep Giving",
+      "settings": {
+        "heading": "Gifts that keep giving",
+        "description": "From daily content tailored to their interests to a lifetime of stories, these gifts are ways to connect with the people you care about, show them you appreciate their knowledge and wisdom, and celebrate what makes them uncommon.",
+        "button_label": "",
+        "button_url": "",
+        "section_bg_color": "#f5f0e8",
+        "heading_color": "#1a4a3a",
+        "text_color": "#333333",
+        "badge_bg_color": "#1a4a3a",
+        "badge_text_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80
       }
     },
     "deal_of_the_day_section_6U3tLU": {
@@ -952,8 +1104,8 @@
           "type": "comparison-slider",
           "name": "t:names.comparison_slider",
           "settings": {
-            "before_image": "shopify://shop_images/485851a8-Tawakkul-1-jpg.webp",
-            "after_image": "shopify://shop_images/4069a1ee-Surah-Araf-Verse-155-4-Metal-Frame-jpg.webp",
+            "before_image": "shopify://shop_images/Pink-Honey-1.png",
+            "after_image": "shopify://shop_images/istock-522735736-40826-1.jpg",
             "slider_style": "horizontal",
             "show_text": false,
             "before_text": "",
@@ -1013,8 +1165,8 @@
         "overlay_color": "#00000026",
         "overlay_style": "solid",
         "gradient_direction": "to top",
-        "padding-block-start": 40,
-        "padding-block-end": 40
+        "padding-block-start": 80,
+        "padding-block-end": 80
       }
     },
     "spotlight_P8UmjN": {
@@ -1160,8 +1312,8 @@
         "section_width": "custom",
         "custom_width": 1000,
         "color_scheme": "",
-        "padding_top": 60,
-        "padding_bottom": 60
+        "padding_top": 80,
+        "padding_bottom": 80
       }
     },
     "section_refLEF": {
@@ -1474,10 +1626,12 @@
   "order": [
     "hero_jVaWmY",
     "bestseller_carousel_bgNiCU",
-    "occasion_carousel_Y8PbLe",
+    "collection_list_grid_zfnXbF",
+    "occasion_carousel_T4UVCz",
     "gift_card_banner_AWqrJd",
     "whats_new_today_LHWJya",
     "collection_list_MJkqHe",
+    "gifts_keep_giving_4fqeye",
     "deal_of_the_day_section_6U3tLU",
     "section_Li6BNn",
     "spotlight_P8UmjN",

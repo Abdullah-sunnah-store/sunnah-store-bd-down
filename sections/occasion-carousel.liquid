@@ -51,6 +51,9 @@
   assign label_style = sec.card_label_style | default: 'below'
 %}
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <div class="gcs-wrapper" id="gcs-{{ section.id }}"
   data-autoplay="{{ sec.autoplay | default: false }}"
   data-autoplay-speed="{{ sec.autoplay_speed | default: 4 | times: 1000 }}"
@@ -161,16 +164,16 @@
                 </div>
 
                 {% if label_style == 'below' and block.settings.card_label != blank %}
-                  <p class="gcs-card-label"
-                    style="
-                      color:{{ sec.card_label_color | default: '#1a1a1a' }};
-                      font-size:{{ sec.card_label_font_size | default: 14 }}px;
-                      font-weight:{{ sec.card_label_weight | default: 400 }};
-                      text-align:{{ sec.card_label_align | default: 'left' }};
-                      padding:{% if card_border_w > 0 %}12px 12px 12px{% else %}10px 0 0{% endif %};
-                    ">
-                    {{ block.settings.card_label }}
-                  </p>
+                  <div style="text-align:{{ sec.card_label_align | default: 'center' }};padding:{% if card_border_w > 0 %}12px 12px 12px{% else %}10px 0 0{% endif %};">
+                    <span class="gcs-card-label"
+                      style="
+                        color:{{ sec.card_label_color | default: '#1a1a1a' }};
+                        font-size:{{ sec.card_label_font_size | default: 14 }}px;
+                        font-weight:{{ sec.card_label_weight | default: 400 }};
+                      ">
+                      {{ block.settings.card_label }}
+                    </span>
+                  </div>
                 {% endif %}
 
               </a>
@@ -334,7 +337,22 @@
   }
 
   /* Labels */
-  #gcs-{{ section.id }} .gcs-card-label { margin: 0; line-height: 1.4; }
+  #gcs-{{ section.id }} .gcs-card-label {
+    margin: 0;
+    line-height: 1.4;
+    display: inline-block;
+    position: relative;
+    text-decoration: none;
+  }
+  #gcs-{{ section.id }} .gcs-card-label::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 100%;
+    height: {{ sec.card_label_underline_thickness | default: 1 }}px;
+    background-color: {{ sec.card_label_underline_color | default: '#1a1a1a' }};
+  }
 
   /* Dots */
   #gcs-{{ section.id }} .gcs-dots {
@@ -571,8 +589,8 @@
     },
     {
       "type": "select", "id": "title_font_style", "label": "Font family",
-      "options": [{"value":"inherit","label":"Theme default"},{"value":"serif","label":"Serif"},{"value":"sans-serif","label":"Sans-serif"},{"value":"monospace","label":"Monospace"}],
-      "default": "inherit"
+      "options": [{"value":"inherit","label":"Theme default"},{"value":"'Cormorant', serif","label":"Cormorant"},{"value":"serif","label":"Serif"},{"value":"sans-serif","label":"Sans-serif"},{"value":"monospace","label":"Monospace"}],
+      "default": "'Cormorant', serif"
     },
     { "type": "range",  "id": "title_gap",            "label": "Space below title (px)", "min": 0, "max": 80, "step": 4, "default": 24 },
 
@@ -650,6 +668,8 @@
     },
     { "type": "color",  "id": "overlay_bg",              "label": "Overlay gradient bg",        "default": "rgba(0,0,0,0.38)", "info": "Only used in Overlay mode." },
     { "type": "color",  "id": "card_label_color",        "label": "Label color",                "default": "#1a1a1a" },
+    { "type": "color",  "id": "card_label_underline_color", "label": "Label underline color",   "default": "#1a1a1a" },
+    { "type": "range",  "id": "card_label_underline_thickness", "label": "Underline thickness (px)", "min": 0, "max": 6, "step": 1, "default": 1 },
     { "type": "range",  "id": "card_label_font_size",    "label": "Label font size (px)",       "min": 10, "max": 32, "step": 1, "default": 14 },
     {
       "type": "select", "id": "card_label_weight",       "label": "Label font weight",
