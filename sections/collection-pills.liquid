@@ -99,7 +99,7 @@
           endif
         -%}
         <div class="coll-pills__pill{% if is_active %} coll-pills__pill--active{% endif %}"
-          style="background: {{ pill_bg }}; border-radius: {{ pill_radius }}px;">
+          style="border-radius: {{ pill_radius }}px;">
           <a class="coll-pills__pill-inner" href="{{ href }}" style="--thumb-size: {{ thumb_size }};"
             {% if is_active %}aria-current="page"{% endif %}>
             {%- if show_thumbs -%}
@@ -159,7 +159,7 @@
         -%}
         <div class="coll-pills__pill{% if is_active %} coll-pills__pill--active{% endif %}"
           {{ block.shopify_attributes }}
-          style="background: {{ pill_bg }}; border-radius: {{ pill_radius }}px;">
+          style="border-radius: {{ pill_radius }}px;">
           <a
             class="coll-pills__pill-inner"
             {% if href != blank %}href="{{ href }}"{% endif %}
@@ -198,7 +198,7 @@
       {%- assign sample_labels = 'baby gifts (0-12 mo.),school-aged gifts,preschooler gifts,toddler gifts (1-3),tween gifts (8-12),gifts for all ages' | split: ',' -%}
       {%- for label in sample_labels -%}
         <div class="coll-pills__pill{% if forloop.first %} coll-pills__pill--active{% endif %}"
-          style="background: {{ pill_bg }}; border-radius: {{ pill_radius }}px;">
+          style="border-radius: {{ pill_radius }}px;">
           <div class="coll-pills__pill-inner" style="--thumb-size: {{ thumb_size }};">
             {%- if show_thumbs -%}
               <div class="coll-pills__thumb">
@@ -317,16 +317,18 @@
   #shopify-section-{{ section.id }} .coll-pills__pill {
     flex: 0 0 auto;
     scroll-snap-align: start;
-    transition: opacity 0.2s ease, background 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
-    border: {{ active_border_width }}px solid transparent;
+    overflow: hidden;
+    background: transparent !important;
+    border: 1px solid #e3e1e1;
+    transition: opacity 0.2s ease, border-color 0.22s ease, box-shadow 0.22s ease;
   }
   #shopify-section-{{ section.id }} .coll-pills__pill:hover { opacity: 0.82; }
 
   #shopify-section-{{ section.id }} .coll-pills__pill-inner {
     display: flex;
     align-items: center;
-    gap: 1rem;
-    padding: 0.5rem 1.6rem 0.5rem 0.5rem;
+    gap: 0.8rem;
+    padding: 0.4rem 1.4rem 0.4rem 0.4rem;
     text-decoration: none;
     color: inherit;
     cursor: pointer;
@@ -346,7 +348,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(0,0,0,0.06);
+    background: rgba(0,0,0,0.04);
   }
   #shopify-section-{{ section.id }} .coll-pills__thumb-img {
     width: 100%; height: 100%; object-fit: cover; display: block;
@@ -432,8 +434,11 @@
     }
   {%- endif -%}
 
-  /* Active pill — stop hover dimming */
-  #shopify-section-{{ section.id }} .coll-pills__pill--active { opacity: 1 !important; }
+  /* Active pill — border + stop hover dimming */
+  #shopify-section-{{ section.id }} .coll-pills__pill--active {
+    border: 2px solid #1a4a3a !important;
+    opacity: 1 !important;
+  }
 
   /* ── Responsive ── */
   @media screen and (max-width: 767px) {

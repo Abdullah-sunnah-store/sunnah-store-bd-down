@@ -224,6 +224,21 @@
             add_to_cart_text: add_to_cart_text
           %}
 
+          {%- if can_add_to_cart -%}
+            <button
+              type="button"
+              class="button button-secondary send-as-gift__btn"
+              data-send-as-gift
+              data-variant-id="{{ variant.id }}"
+              style="--add-to-cart-font-case: {{ settings.button_text_case }};"
+            >
+              <span class="svg-wrapper send-as-gift__icon" aria-hidden="true">
+                {{- 'icon-gift.svg' | inline_asset_content -}}
+              </span>
+              <span>Send as Gift</span>
+            </button>
+          {%- endif -%}
+
           {% content_for 'block',
             type: 'accelerated-checkout',
             id: 'accelerated-checkout',
@@ -363,6 +378,30 @@
     {% endif %}
   </local-pickup>
 {% endif %}
+
+{% render 'send-as-gift-modal' %}
+<script src="{{ 'send-as-gift.js' | asset_url }}" defer></script>
+
+{% stylesheet %}
+  .send-as-gift__btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--gap-xs, 0.5rem);
+    margin-top: var(--margin-xs, 0.5rem);
+  }
+
+  .send-as-gift__icon {
+    display: flex;
+    align-items: center;
+  }
+
+  .send-as-gift__icon svg {
+    width: var(--icon-size-sm, 1.1rem);
+    height: var(--icon-size-sm, 1.1rem);
+  }
+{% endstylesheet %}
 
 {% render 'buy-buttons-styles' %}
 
